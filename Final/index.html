@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tiger Resource Hub</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar (to move between pages section)-->
+
+    <header class="main-header">
+
+        <div class="header-brand">
+
+            <img
+                src="assets/fhsu-logo.png"
+                alt="Fort Hays State University logo"
+                class="fhsu-logo"
+            >
+
+            <h1>Tiger Resource Hub</h1>
+
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#resources">Resources</a>
+            <a href="#bookmarks">Bookmarks</a>
+            <a href="#action-list">My Action List</a>
+            <a href="#about">About</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Homepage (introduce the application)-->
+    <main>
+
+        <section id="home" class="hero">
+            <h2>Find the Support You Need at FHSU</h2>
+
+            <p>
+                College life can be challenging, but you don't have
+                to figure everything out alone.
+                Explore campus resources, find helpful services,
+                and plan your next steps.
+            </p>
+
+            <a href="#resources" class="hero-button">
+                Explore Resources
+            </a>
+        </section>
+
+        <!-- Resource Directory (contains search, filter, and resource cards) -->
+        <section id="resources" class="resource-section">
+
+            <h2>Explore Campus Resources</h2>
+
+            <p>
+                Find helpful resources for your academic,
+                personal, and student life needs.
+            </p>
+
+            <!-- Search -->
+            <div class="search-area">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search for resources..."
+                >
+            </div>
+
+            <!-- Filters -->
+            <div class="filter-area">
+
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                </select>
+
+                <select id="locationFilter">
+                    <option value="all">All Locations</option>
+                    <option value="on-campus">On Campus</option>
+                    <option value="online">Online</option>
+                    <option value="both">Both</option>
+                </select>
+
+                <button id="clearFilters">
+                    Clear Filters
+                </button>
+
+            </div>
+
+            <!-- Resource Cards -->
+            <div id="resourceContainer" class="resource-grid">
+                <!-- JavaScript will display resources here -->
+            </div>
+
+        </section>
+
+        <!-- Bookmarks (display saved resources)-->
+        <section id="bookmarks" class="content-section">
+
+            <h2>My Bookmarked Resources</h2>
+
+            <p>
+                Keep your favorite resources in one place
+                so you can easily find them later.
+            </p>
+
+            <div id="bookmarkContainer" class="resource-grid">
+                <!-- Bookmarked resources will appear here -->
+            </div>
+
+        </section>
+
+        <!-- Action List (Display students' tasks)-->
+
+        <!-- MY ACTION LIST -->
+        <section id="action-list" class="content-section">
+
+            <h2>My Action List</h2>
+
+            <p>
+                Organize your next steps, set due dates,
+                and keep track of your progress.
+            </p>
+
+            <!-- Add Task Form -->
+            <div class="task-form-container">
+
+                <h3>Add a New Task</h3>
+
+                <form id="taskForm">
+
+                    <!-- Task Name -->
+                    <div class="form-group">
+                        <label for="taskInput">Task Description</label>
+
+                        <input
+                            type="text"
+                            id="taskInput"
+                            placeholder="Example: Schedule a tutoring appointment"
+                            maxlength="120"
+                            required
+                        >
+                    </div>
+
+                    <!-- Connect Resource -->
+                    <div class="form-group">
+                        <label for="taskResource">
+                            Connect to a Resource (Optional)
+                        </label>
+
+                        <select id="taskResource">
+                            <option value="">No Resource Selected</option>
+                        </select>
+                    </div>
+
+                    <!-- Due Date -->
+                    <div class="form-group">
+                        <label for="taskDueDate">Due Date (Optional)</label>
+
+                        <input
+                            type="date"
+                            id="taskDueDate"
+                        >
+                    </div>
+
+                    <button type="submit" class="add-task-button">
+                        + Add Task
+                    </button>
+
+                </form>
+
+                <!-- Confirmation Messages -->
+                <p id="taskMessage" role="status" aria-live="polite"></p>
+
+            </div>
+
+            <!-- Upcoming Tasks -->
+            <div class="task-list-section">
+
+                <h3>Upcoming Tasks</h3>
+
+                <div id="upcomingTasks" class="task-list">
+                    <!-- JavaScript displays upcoming tasks here -->
+                </div>
+
+            </div>
+
+            <!-- Completed Tasks -->
+            <div class="task-list-section">
+
+                <h3>Completed Tasks</h3>
+
+                <div id="completedTasks" class="task-list">
+                    <!-- JavaScript displays completed tasks here -->
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- About (explain the purpose of the webpage)-->
+        <section id="about" class="content-section">
+
+            <h2>About Tiger Resource Hub</h2>
+
+            <p>
+                Tiger Resource Hub is a student-created project
+                designed to help FHSU students discover campus
+                resources and organize their next steps.
+            </p>
+
+            <p>
+                This is an informational student prototype
+                and is not an official FHSU university service.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            Tiger Resource Hub | Student-Created Prototype
+        </p>
+        <p>Not an official FHSU service.</p>
+    </footer>
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

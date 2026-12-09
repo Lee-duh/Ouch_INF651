@@ -1,0 +1,563 @@
+/* TIGER RESOURCE HUB with FHSU color palette*/
+/* General styling */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    color: #222222;
+    line-height: 1.6;
+}
+
+
+/* FHSU HEADER WITH LOGO */
+.main-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background-color: #000000;
+    width: 100%;
+    padding: 15px 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    box-sizing: border-box;
+}
+
+/* Logo and website title */
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.fhsu-logo {
+    width: 65px;
+    height: auto;
+    max-height: 65px;
+    object-fit: contain;
+}
+
+.header-brand h1 {
+    color: #FDB913;
+    font-size: 40px;
+    margin: 0;
+}
+
+/* Navigation */
+.main-header nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.main-header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.main-header nav a:hover {
+    color: #FDB913;
+}
+
+/* Mobile header */
+@media (max-width: 768px) {
+
+    .main-header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 12px;
+    }
+
+    .header-brand {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .fhsu-logo {
+        width: 48px;
+        max-height: 48px;
+    }
+
+    .header-brand h1 {
+        font-size: 20px;
+    }
+
+    .main-header nav {
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .main-header nav a {
+        font-size: 12px;
+    }
+}
+
+/* MAIN CONTENT */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 35px 20px;
+}
+
+section {
+    background-color: #FDB913;
+    padding: 35px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+section h2 {
+    color: #000000;
+    margin-top: 0;
+}
+
+/* HOMEPAGE / HERO */
+.hero {
+    background-color: #FDB913;
+    padding: 55px 40px;
+    border-radius: 15px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 750px;
+    font-size: 17px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #63666A;
+}
+
+/* RESOURCE DIRECTORY */
+.resource-section {
+    background-color: #FDB913;
+}
+
+.search-area {
+    margin: 25px 0 15px;
+}
+
+.search-area input {
+    width: 100%;
+    max-width: 500px;
+    padding: 13px;
+    border: 1px solid #064851;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.filter-area {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.filter-area select, 
+.filter-area button {
+    padding: 11px 15px;
+    border-radius: 6px;
+    border: 1px solid #064851;
+    font-size: 14px;
+}
+
+.filter-area select {
+    background-color: #ffffff;
+}
+
+.filter-area button {
+    background-color: #000000;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.filter-area button:hover {
+    background-color: #63666A;
+}
+
+/* Resource cards will use this layout */
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* OTHER SECTIONS */
+.content-section {
+    background-color: #FDB913;
+}
+
+footer {
+    background-color: #000000;
+    color: #FDB913;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .hero {
+        padding: 35px 25px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .resource-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+
+    main {
+        padding: 20px 12px;
+    }
+
+    section {
+        padding: 22px;
+    }
+
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-area {
+        flex-direction: column;
+    }
+
+    .filter-area select,
+    .filter-area button {
+        width: 100%;
+    }
+}
+
+
+/* RESOURCE CARDS */
+.resource-card {
+    background-color: #ffffff;
+    border: 1px solid #064851;
+    border-radius: 12px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover effect */
+.resource-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+}
+
+/* Category label */
+.category-label {
+    display: inline-block;
+    width: fit-content;
+    background-color: #FFF6DC;
+    color: #4B180E;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Resource title */
+.resource-card h3 {
+    color: #000000;
+    font-size: 19px;
+    margin: 5px 0;
+}
+
+/* Resource description */
+.resource-card p {
+    font-size: 14px;
+    color: #63666A;
+    margin: 3px 0;
+}
+
+/* Official resource link */
+.resource-link {
+    display: inline-block;
+    width: fit-content;
+    background-color: #000000;
+    color: #FDB913;
+    text-decoration: none;
+    padding: 9px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.resource-link:hover {
+    background-color: #63666A;
+}
+
+/* Source date */
+.resource-card .source-date {
+    font-size: 11px;
+    color: #8D7249;
+    margin-top: auto;
+}
+
+
+/* RESOURCE DETAILS */
+.resource-card details {
+    margin-top: 10px;
+    border-top: 1px solid #e2e2e2;
+    padding-top: 12px;
+}
+
+.resource-card summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #064851;
+    padding: 5px 0;
+}
+
+.resource-card summary:hover {
+    color: #BE5E28;
+}
+
+.resource-card details[open] summary {
+    margin-bottom: 12px;
+}
+
+/* BOOKMARK BUTTON */
+.bookmark-button {
+    width: 100%;
+    padding: 11px;
+    background-color: #FDB913;
+    color: #000000;
+    border: 1px solid #FDB913;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: background-color 0.3s;
+}
+
+.bookmark-button:hover {
+    background-color: #e5a400;
+}
+
+.bookmark-button:focus-visible,
+.resource-card summary:focus-visible {
+    outline: 3px solid #064851;
+    outline-offset: 3px;
+}
+
+/* BOOKMARK SECTION */
+#bookmarks {
+    border-top: 4px solid #FDB913;
+}
+
+
+/* Action List */
+/* Task form container */
+.task-form-container {
+    background-color: #FFF6DC;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 25px 0;
+}
+
+.task-form-container h3 {
+    margin-top: 0;
+    color: #000000;
+}
+
+/* Form groups */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+    padding: 12px;
+    border: 1px solid #A7A8AA;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #ffffff;
+    width: 100%;
+}
+
+/* Add task button */
+.add-task-button {
+    background-color: #000000;
+    color: #FDB913;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.add-task-button:hover {
+    background-color: #4B180E;
+}
+
+/* Task list sections */
+.task-list-section {
+    margin-top: 35px;
+}
+
+.task-list-section h3 {
+    border-bottom: 3px solid #FDB913;
+    padding-bottom: 10px;
+}
+
+/* Individual task cards */
+.task-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e2e2;
+    border-left: 5px solid #FDB913;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 15px;
+}
+
+.task-card h4 {
+    margin: 0 0 8px;
+    color: #000000;
+}
+
+.task-card p {
+    color: #63666A;
+    font-size: 14px;
+    margin: 6px 0;
+}
+
+/* Task buttons */
+.task-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.task-actions button {
+    padding: 8px 13px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.complete-task-button {
+    background-color: #064851;
+    color: #ffffff;
+}
+
+.edit-task-button {
+    background-color: #FDB913;
+    color: #000000;
+}
+
+.delete-task-button {
+    background-color: #4B180E;
+    color: #ffffff;
+}
+
+.task-actions button:hover {
+    opacity: 0.8;
+}
+
+/* Completed task styling */
+.task-card.completed {
+    border-left-color: #768A58;
+    background-color: #f7f8f5;
+}
+
+.task-card.completed h4 {
+    color: #63666A;
+    text-decoration: line-through;
+}
+
+/* Empty task messages */
+.empty-task-message {
+    color: #8D7249;
+    font-style: italic;
+    padding: 10px 0;
+}
+
+/* Confirmation message */
+#taskMessage {
+    font-weight: bold;
+    color: #064851;
+    margin-bottom: 0;
+}
+
+/* Keyboard accessibility */
+.task-actions button:focus-visible,
+.add-task-button:focus-visible,
+.form-group input:focus-visible,
+.form-group select:focus-visible {
+    outline: 3px solid #064851;
+    outline-offset: 3px;
+}
+
+/* Mobile layout */
+@media (max-width: 500px) {
+
+    .task-form-container {
+        padding: 18px;
+    }
+
+    .task-actions {
+        flex-direction: column;
+    }
+
+    .task-actions button {
+        width: 100%;
+    }
+}
+

@@ -1,4 +1,3 @@
-:::writing{variant="document" id="73184"}
 # Tiger Resource Hub
 
 ## 1. Project Overview
@@ -172,4 +171,4 @@ Tiger Resource Hub is a student-created class project intended to make selected 
 It is not an official Fort Hays State University service and is not affiliated with or officially adopted by the university.
 
 The application does not determine student eligibility for services, provide professional advice, or collect sensitive personal information.
-:::
+
